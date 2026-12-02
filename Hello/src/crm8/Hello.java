@@ -8,3 +8,11 @@ public class Hello {
 	}
 
 }
+
+class C{
+	
+	class D{
+		
+	}
+	
+}
