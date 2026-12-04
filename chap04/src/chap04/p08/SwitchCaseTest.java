@@ -23,15 +23,19 @@ public class SwitchCaseTest {
 			break;
 		}
 		
-		if (score.equals("1")) {
-			
-		} else if(){
-
-		} else if(){
-
-		} else if(){
-
-		} else 
+		System.out.printf("%s \n","*".repeat(50));
+		
+		if (score.equals("1") == true) {
+			System.out.printf("%s => A학점 \n", score);
+		} else if(score.equals("2") == true){
+			System.out.printf("%s => B학점 \n", score);
+		} else if(score.equals("3") == true){
+			System.out.printf("%s => C학점 \n", score);
+		} else if(score.equals("4") == true){
+			System.out.printf("%s => D학점 \n", score);
+		} else {
+			System.out.printf("%s => F학점 \n",score);
+		}
 		
 		System.out.printf("The end");
 	}
