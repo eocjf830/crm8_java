@@ -70,6 +70,28 @@ public class StringLibraryTest {
 			
 		}
 		
+		//(string).trim : 앞뒤에 빈공간이 있으면 삭제하는 기능
+		String str17 = new String("   Hello kdc   ");
+		System.out.printf("**%s** \n",str17);
+		System.out.printf("**%s** \n",str17.trim());
+		
+		// 객체(문자열)비교는 == <-이것으로 하면안된다. 무조건 다른방법(함수)으로 해야된다.
+		String str18 = new String("java");
+		String str19 = new String("java");
+		String str20 ="java";
+		String str21 ="java";
+		
+		System.out.printf("str18 == str19 결과 %b \n", str18 == str19);
+		System.out.printf("str20 == str21 결과 %b \n", str20 == str21);
+		System.out.printf("str18.equals(str19) 결과 %b \n", str18.equals(str19));
+		System.out.printf("str20.equals(str21) 결과 %b \n", str20.equals(str21));
+		System.out.printf("str18.equals(str20) 결과 %b \n", str18.equals(str20));
+		
+		//equalsIgnoreCase : 서로 다른문자열을 대소문자와 상관없이 비교하는 방법
+		String str22 = new String("JAVA");
+		String str23 = new String("java");
+		System.out.printf("str22.equalsIgnoreCase(str23) 결과과 %b \n", str22.equalsIgnoreCase(str23));
+		
 	}
 
 }
