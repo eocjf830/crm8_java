@@ -10,7 +10,23 @@ public class Score {
 	int kor;
 	int sci;
 	
-	 //멤버함수(getter, setter)
+	//디생
+	public Score() {
+	}
+	//매생
+	
+	 public Score(String name, int ban, int no, boolean gender, int math, int kor, int sci) {
+		super();
+		this.name = name;
+		this.ban = ban;
+		this.no = no;
+		this.gender = gender;
+		this.math = math;
+		this.kor = kor;
+		this.sci = sci;
+	}
+
+	//멤버함수(getter, setter)
 	public String getName() {
 		return name;
 	}

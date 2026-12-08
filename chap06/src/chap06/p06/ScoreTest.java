@@ -7,7 +7,7 @@ public class ScoreTest {
 		// 홍길동, 3반, 10번, 남자, 100, 100, 90
 		//1. 객체를 만든다.
 		Score score = new Score();
-		
+		Score score2 = new Score("홍길동", 8, 10, false, 100, 100, 90);
 		//2. 멤버변수에 값을 등록한다.
 		score.setName("홍길동");
 		score.setBan(8);
@@ -25,6 +25,14 @@ public class ScoreTest {
 		//5.전체내용을 출력한다.
 		System.out.printf("%s \n",score.toString());
 		System.out.printf("%s \n",score);
+		
+		System.out.printf("총점 = %5d \n",score2.total());
+		//4. 평균을 출력한다.
+		System.out.printf("평균 = %.2f \n",score2.average());
+		
+		//5.전체내용을 출력한다.
+		System.out.printf("%s \n",score2.toString());
+		System.out.printf("%s \n",score2);
 	}
 
 }

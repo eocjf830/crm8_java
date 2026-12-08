@@ -10,6 +10,25 @@ public class Computer {
 	int general;
 	int powerPoint;
 	int excel;
+	
+	//디생
+	public Computer() {
+	}
+	//매생
+	
+	public Computer(String name, int lecture, int no, boolean gender, int information, int general, int powerPoint,
+	    int excel) {
+		super();
+		this.name = name;
+		this.lecture = lecture;
+		this.no = no;
+		this.gender = gender;
+		this.information = information;
+		this.general = general;
+		this.powerPoint = powerPoint;
+		this.excel = excel;
+	}
+
 	//멤버함수(getter, setter)
 	public String getName() {
 		return name;
