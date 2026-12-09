@@ -1,32 +1,45 @@
 package chap09.p14;
 
 public class Student {
-	// 멤버변수(인변,정변) : private
-	// 인스턴스멤버변수
-	String name;
+	//멤버변수(인변,정변): private
+	//인스턴스멤버변수
+	public String name;
 	private int kor;
 	private int eng;
 	private int math;
-	// 정적멤버변수(Student 모든객체들이 공통으로 사용)
-	public static String shoolname;
-	public static int studentObjectcount = 0;
-
-	// 생성자(디생,매생,this통합) : Class
+	//정적멤버변수(Student 모든객체들이 공통으로 사용)
+	public static String schoolName; 
+	public static int studentObjectCount = 0; 
+	public static int[] scoreArray = new int[1000]; 
+	
+	static {
+		System.out.println("정적블록 초기화 기능입니다.");
+		schoolName = "미성고";
+		studentObjectCount = 0; 
+		for (int i = 0; i < scoreArray.length; i++) {
+			scoreArray[i] = i; 
+		}
+	}
+	
+	//생성자(디생,매생,this통합): class
 	public Student() {
 		this(null, 0, 0, 0);
+		System.out.println("생성자함수입니다.1");
+	
 	}
 
 	public Student(String name, int kor, int eng, int math) {
 		super();
-		//객체가 만들어질때 마다 객체카운트
-		Student.studentObjectcount++;
+		//객체가 만들어질 때 마다 객체카운트를 증가시킨다.
+		Student.studentObjectCount++; 
+		
 		this.name = name;
 		this.kor = kor;
 		this.eng = eng;
 		this.math = math;
+		System.out.println("생성자함수입니다.2");
 	}
-	// 멤버함수(getter, setter, calculate, print) : public, overloadding(함수명같고, 매개변수갯수다르고, 타입이 틀려야 된다.)
-
+	//멤버함수(getter, setter,calculate,print): public, overloadding(함수명같고,매개변수갯수다르고,갯수같으면타입틀려야함)
 	public String getName() {
 		return name;
 	}
@@ -59,28 +72,25 @@ public class Student {
 		this.math = math;
 	}
 
-	public static String getShoolname() {
-		return shoolname;
+	public static String getSchoolName() {
+		return schoolName;
 	}
 
-	public static void setShoolname(String shoolname) {
-		Student.shoolname = shoolname;
+	public static void setSchoolName(String schoolName) {
+		Student.schoolName = schoolName;
 	}
-
+	
 	public int total() {
-		return this.eng + this.kor + this.math;
-
+		return this.eng + this.kor + this.math; 
 	}
-
+	
 	public double average() {
-		return total() / 3.0;
-
+		return total() / 3.0; 
 	}
 
 	@Override
 	public String toString() {
-		String strData = String.format("total = %d, avr = %.2f, 학교명 = %s", total(), average(),Student.shoolname);
-		return "Student [name=" + name + ", kor=" + kor + ", eng=" + eng + ", math=" + math + " ," + strData + "]";
+		String strData = String.format("total = %d, avr = %.2f, 학교명 = %s", total(), average(), Student.schoolName);
+		return "[name=" + name + ", kor=" + kor + ", eng=" + eng + ", math=" + math +" ," +strData + "]";
 	}
-
 }
