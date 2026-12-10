@@ -1,5 +1,7 @@
 package exampleTest.chapter02;
 
+import java.util.Scanner;
+
 public class Exam02 {
 
 	public static void main(String[] args) {
@@ -21,12 +23,6 @@ public class Exam02 {
 
       scanner.close();
   }
-
-  
-  public static void main(String[] args) {
-      new Scanner().practice2();
-  }
-
 	}
 
 
