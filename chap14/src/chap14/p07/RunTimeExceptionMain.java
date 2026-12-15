@@ -18,7 +18,7 @@ public class RunTimeExceptionMain {
 		} catch (ClassCastException e) {
 			System.out.println("형변환 예외발생");
 		} catch (Exception e) {
-			System.out.println("예외발생");
+			System.out.println("예외발생 \n");
 		}
 		System.out.println("The end!");
 		}
