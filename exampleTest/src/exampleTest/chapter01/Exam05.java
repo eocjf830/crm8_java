@@ -1,4 +1,4 @@
-package exampleTest.chapter04;
+package exampleTest.chapter01;
 
 import java.util.Scanner;
 
@@ -13,7 +13,7 @@ public class Exam05 {
 		
 		System.out.printf("첫번째문자 : %c \n",charData);
 		System.out.printf("%c 유니코드 : %d \n",charData,(int)charData);
-
+		
 	}
 
 }

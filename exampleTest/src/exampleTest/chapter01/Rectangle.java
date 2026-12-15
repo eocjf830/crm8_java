@@ -1,4 +1,4 @@
-package exampleTest.chapter03;
+package exampleTest.chapter01;
 
 public class Rectangle {
 	// 멤변(인멤,정멤,(인상수,정상수 : 명시적초기값)

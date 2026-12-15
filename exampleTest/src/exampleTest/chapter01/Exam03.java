@@ -1,4 +1,4 @@
-package exampleTest.chapter03;
+package exampleTest.chapter01;
 
 import java.util.Scanner;
 
