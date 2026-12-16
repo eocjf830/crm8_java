@@ -15,5 +15,6 @@ public class BeepThread implements Runnable {
 			}
 			
 		}
+		System.out.println("BeepThread 스레드종료");
 	}
 }

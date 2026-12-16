@@ -18,10 +18,16 @@ public class MultiThreadMain {
 		// 4.동시에 실행한다.
 		Thread myThread1 = new Thread(run1);
 		Thread myThread2 = new Thread(run2);
+		//5.데몬스래드 설정
+		myThread1.setDaemon(true);
+		myThread2.setDaemon(true);
+		
 		myThread1.start();
 		myThread2.start();
-
-		System.out.println("The end!");
+		
+		//메인스레드 3초멈춤
+		Thread.sleep(3000);
+		System.out.println("메인스레드 종료");
 	}
 
 }

@@ -14,6 +14,7 @@ public class SoundThread implements Runnable {
 				System.out.println("인터럽트예외처리");
 			}
 		}
+		System.out.println("SoundThread 스레드종료");
 	}
 
 }
