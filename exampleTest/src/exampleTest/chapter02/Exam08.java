@@ -1,37 +1,50 @@
 package exampleTest.chapter02;
 
 import java.util.Scanner;
+import java.util.regex.Pattern;
 
 public class Exam08 {
 
 	public static void main(String[] args) {
-		
-		Scanner scan = new Scanner(System.in);
-		System.out.printf("주민번호를 형식에 맞게(- 포함) 입력해 주세요. : ");
-		String pno = scan.nextLine();
-				
 
+		Scanner scan = new Scanner(System.in);
+		String pattern = "\\d{6}\\-[1-4]\\d{6}"; // 숫자만
 
 		try {
-			
-			if (pno.charAt(7) == '1' || pno.charAt(7) == '3') {
-				System.out.printf("남자");
-			} else if (pno.charAt(7) == '2' || pno.charAt(7) == '4') {
-				System.out.printf("여자");
-			} else {
-				System.out.printf("잘못 입력하셨습니다.");
+			// 1.주민번호입력
+			System.out.print("주민번호입력:");
+			String registNumber = scan.nextLine();
+			boolean flag = Pattern.matches(pattern, registNumber);
+			if (flag == false) {
+				throw new RegistPatternException("주민번호 패턴 오류발생");
 			}
-		} catch (StringIndexOutOfBoundsException e) {
-			System.out.printf("주민번호를 형식에 맞게(- 포함) 입력해 주세요.");
+			// 2.남자인지 여자인지 구별
+			char gender = registNumber.charAt(7);
+			switch (gender) {
+			case '1':
+			case '3':
+				System.out.println("남자");
+				break;
+			case '2':
+			case '4':
+				System.out.println("여자");
+				break;
+			default:
+				System.out.println("잘못입력으로 성별구별이 쉽지않습니다.!");
+				break;
+			}
+		} catch (RegistPatternException e) {
+			System.out.println("주민번호 패턴예외발생");
+			System.out.println(e.getMessage());
 		} catch (Exception e) {
-			System.out.printf("입력 처리 중 오류가 발생했습니다.");
-			
-		}	finally {
+			System.out.println("예외발생");
+			e.printStackTrace();
+		} finally {
 			scan.close();
-			
+
 		}
 
-
+		System.out.println("The end!");
 	}
 
 }
