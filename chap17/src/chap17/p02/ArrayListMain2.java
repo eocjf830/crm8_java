@@ -113,6 +113,12 @@ public class ArrayListMain2 {
 			al5.remove("다");
 			System.out.printf("al5.add(사) al5.remove(다) : %s \n",al5.toString());
 			
+		//18 set 내용중에 원하는 객체가 있는지 체크하는 함수
+			// contians(Object obj)
+			// al5 [바,라,사]
+			System.out.printf("al5[바, 라, 사] = al5.contains(바) : %s \n", al5.contains("바"));
+			System.out.printf("al5[바, 라, 사] = al5.contains(바) : %s \n", al5.contains("가"));
+			
 		}
 
 
