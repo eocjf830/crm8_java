@@ -1,7 +1,5 @@
 package chap14.p07;
 
-import java.util.Arrays;
-
 public class RunTimeExceptionMain5 {
 
 	public static void main(String[] args) {

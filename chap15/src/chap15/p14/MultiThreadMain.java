@@ -1,7 +1,6 @@
 package chap15.p14;
 
 import java.awt.Toolkit;
-import java.util.Iterator;
 
 public class MultiThreadMain {
 

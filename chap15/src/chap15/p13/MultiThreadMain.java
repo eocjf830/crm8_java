@@ -1,8 +1,5 @@
 package chap15.p13;
 
-import java.awt.Toolkit;
-import java.util.Iterator;
-
 public class MultiThreadMain {
 
 	public static void main(String[] args) throws InterruptedException {

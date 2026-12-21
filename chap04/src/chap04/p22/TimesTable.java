@@ -1,7 +1,5 @@
 package chap04.p22;
 
-import java.util.Iterator;
-
 public class TimesTable {
 
 	public static void main(String[] args) {

@@ -1,6 +1,6 @@
 package bcd.cde;
 
-import abc.bcd.*;
+import abc.bcd.A;
 
 public class B extends A {
 	

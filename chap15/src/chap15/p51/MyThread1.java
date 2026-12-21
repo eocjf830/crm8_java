@@ -1,7 +1,5 @@
 package chap15.p51;
 
-import chap15.p24.myThread;
-
 public class MyThread1 extends Thread {
 	@Override
 	public void run() {

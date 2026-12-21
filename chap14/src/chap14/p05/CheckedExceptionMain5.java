@@ -1,8 +1,5 @@
 package chap14.p05;
 
-import java.io.FileInputStream;
-import java.io.FileNotFoundException;
-
 public class CheckedExceptionMain5 {
 
 	public static void main(String[] args) {

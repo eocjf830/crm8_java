@@ -1,7 +1,5 @@
 package chap10.p28;
 
-import java.util.Iterator;
-
 public class AnimalTest2 {
 
 	public static void main(String[] args) {

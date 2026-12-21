@@ -1,7 +1,5 @@
 package chap13.p04;
 
-import chap13.p04.A.InnerA;
-
 public class InnerMain {
 
 	public static void main(String[] args) {
