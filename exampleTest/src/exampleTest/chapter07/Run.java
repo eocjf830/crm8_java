@@ -20,7 +20,10 @@ public class Run {
 		이름 : 홍길동 / 과목 : 자바 / 점수 : 20*/
 		
 		//1.학생정보입력
+		//ArrayList<Student>, HashSet<Student>, HashMap<Integer,Student>
 		Set<Student> set = new HashSet<Student>();
+		Student[] stuArray = new Student[5];
+		
 		set.add(new Student(1,"김길동","자바",100));
 		set.add(new Student(2,"박길동","디비",50));
 		set.add(new Student(3,"이길동","자바",85));
@@ -67,3 +70,5 @@ public class Run {
 	}
 
 }
+
+
