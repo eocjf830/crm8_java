@@ -1,64 +1,68 @@
-package exampleTest.chapter09.model;
+package exampleTest.chapter09.Model;
 
 import java.util.Objects;
 
-public class Music {
-	//멤변(인멤,정멤,(인상수,정상수:명시적초기값)
+public class Music implements Comparable<Music> {
 	private String title;
 	private String singer;
-	//생성자(디생,매생,this통합,부모생성자책임), (static블럭)
+	private int rank;
+
 	public Music() {
-		this(null, null);
 	}
+
 	public Music(String title, String singer) {
-		super();
 		this.title = title;
 		this.singer = singer;
-	}	
-	//멤함(인멤함,정멤함,추함,연산,겟터,셋터,오버라이딩(equals,hashcode,toString))
+	}
+
 	public String getTitle() {
 		return title;
 	}
+
 	public void setTitle(String title) {
 		this.title = title;
 	}
+
 	public String getSinger() {
 		return singer;
 	}
+
 	public void setSinger(String singer) {
 		this.singer = singer;
 	}
-	
-	@Override
-	public int hashCode() {
-		return Objects.hash(this.title, this.singer);
+		
+
+	public int getRank() {
+		return rank;
 	}
-	
-	@Override
-	public boolean equals(Object obj) {
-		if (!(obj instanceof Music)) {
-			return false;
-		}
-		Music music = (Music)obj;
-		return this.equals(music.title) && this.singer.equals(music.singer);
+
+	public void setRank(int rank) {
+		this.rank = rank;
 	}
-	
-	public int compareTo(Music m) {
-		int result = this.title.compareTo(m.title);
-		if (result != 0) {
-			return result;
-		}
-		return this.singer.compareTo(m.singer);
-	}
-	
-	
+		
+
 	@Override
 	public String toString() {
-		return "[" + title + ", " + singer + "]";
+		return "Music [title=" + title + ", singer=" + singer + ", rank=" + rank + "]";
+	}
+
+	@Override
+	public int hashCode() {
+		return Objects.hash(singer, title);
+	}
+		
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null || getClass() != obj.getClass())
+			return false;
+		Music other = (Music) obj;
+		return Objects.equals(singer, other.singer) && Objects.equals(title, other.title);
 	}
 	
-	
-	
-	//이너클래스(인스턴스 이너클래스, 정적 이너클래스, 지역 이너클래스)
-	//이너인터페이스(정적 이너인터페이스)
+	@Override
+	public int compareTo(Music o) {
+		return o.singer.compareTo(this.singer);
+	}
 }
